@@ -1,0 +1,215 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Hero section */
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: linear-gradient(to bottom, #ffffff 0%, #ffffff 50%, #f5f5f5 50%, #f5f5f5 100%);
+}
+
+/* Background color blocks */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    background: linear-gradient(to right, #ffffff 0%, #ffffff 50%, #e8dcc6 50%, #e8dcc6 100%);
+    z-index: 1;
+}
+
+/* Image container */
+.image-container {
+    position: relative;
+    z-index: 3;
+    margin-bottom: 40px;
+}
+
+.portrait-image {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 4px solid #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.portrait-image:hover {
+    transform: scale(1.05);
+}
+
+/* Content */
+.content {
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    padding: 0 20px;
+}
+
+/* Title */
+.title {
+    margin-bottom: 30px;
+    font-size: 3rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.title-line {
+    display: block;
+}
+
+.title-bold {
+    font-weight: 700;
+    font-size: 3.5rem;
+}
+
+/* Description */
+.description {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #666;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+/* Read more link */
+.read-more {
+    display: inline-block;
+    text-decoration: underline;
+    color: #333;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+.read-more:hover {
+    color: #666;
+}
+
+/* Mobile responsive design */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero-section {
+        min-height: 100vh;
+        padding: 20px 0;
+    }
+    
+    .portrait-image {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .title {
+        font-size: 2.2rem;
+        margin-bottom: 25px;
+    }
+    
+    .title-bold {
+        font-size: 2.5rem;
+    }
+    
+    .description {
+        font-size: 1rem;
+        margin-bottom: 25px;
+        padding: 0 10px;
+    }
+    
+    .read-more {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .portrait-image {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .title {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+    
+    .title-bold {
+        font-size: 2rem;
+    }
+    
+    .description {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+    
+    .content {
+        padding: 0 5px;
+    }
+}
+
+/* Tablet responsive design */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .portrait-image {
+        width: 280px;
+        height: 280px;
+    }
+    
+    .title {
+        font-size: 2.8rem;
+    }
+    
+    .title-bold {
+        font-size: 3.2rem;
+    }
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+    .portrait-image {
+        width: 350px;
+        height: 350px;
+    }
+    
+    .title {
+        font-size: 3.5rem;
+    }
+    
+    .title-bold {
+        font-size: 4rem;
+    }
+    
+    .description {
+        font-size: 1.2rem;
+    }
+}
